@@ -1,0 +1,12 @@
+{
+  "batch_ref": "bat-c337f3680ead",
+  "changed": [
+    "frontend/index.html"
+  ],
+  "commit_no": 5,
+  "commit_ref": "mc-721814e1b8c7",
+  "parent_commit_ref": "mc-ae0fc4388e80",
+  "summary": "Levels, moves, screens, high score, polish",
+  "tree_hash": "sha256:959f9cada636604db33bc1ba82fed347457dcb032c37ac195b4343c5f0ea6e72",
+  "validation_status": "approved"
+}

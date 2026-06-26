@@ -1,0 +1,47 @@
+{
+  "batch_id": "bat-8a9c5833cbc7",
+  "change_type": "add-feature",
+  "commit_ref": "mc-c6326ada66b2",
+  "goal_md": "Clear, gravity, cascades, scoring",
+  "is_repair": false,
+  "ordinal": 3,
+  "parent_commit_ref": "mc-eb05dc6d6f40",
+  "plan": {
+    "acceptance_commands": [
+      "test -f frontend/index.html",
+      "grep -q '<canvas' frontend/index.html"
+    ],
+    "allowed_files": [
+      "frontend/index.html"
+    ],
+    "batch_id": "bat-8a9c5833cbc7",
+    "blueprint_id": "bp-f3f1f7fe2e10",
+    "change_summary": [
+      "Apply requested changes",
+      "Update prompt pack"
+    ],
+    "change_type": "add-feature",
+    "goal_md": "Clear, gravity, cascades, scoring",
+    "is_repair": false,
+    "ordinal": 3,
+    "parent_commit_ref": "mc-eb05dc6d6f40",
+    "schema_version": "matrix.builder.batch-plan/v1",
+    "tasks": [
+      {
+        "acceptance_criteria": [
+          "Change implemented",
+          "Tests pass",
+          "No Matrix control files changed"
+        ],
+        "allowed_files": [
+          "frontend/index.html"
+        ],
+        "task_id": "TASK-002",
+        "title": "Clear, gravity, cascades, scoring"
+      }
+    ],
+    "title": "Clear, gravity, cascades, scoring"
+  },
+  "status": "committed",
+  "title": "Clear, gravity, cascades, scoring"
+}

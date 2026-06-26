@@ -1,0 +1,13 @@
+{
+  "blueprint_id": "bp-f3f1f7fe2e10",
+  "current_commit_ref": "mc-721814e1b8c7",
+  "idea": "A polished neon Match-3 (Bejeweled-style) gem-swap puzzle game, single self-contained HTML file, runs on GitHub Pages, mobile + desktop",
+  "last_failing_batch": null,
+  "next_batch_ordinal": 6,
+  "next_commit_no": 6,
+  "project_id": "bp-f3f1f7fe2e10",
+  "quality": "standard",
+  "slug": "a-polished-neon-match-3-bejeweled-style-gem-swap-puzzle-game-single-self",
+  "title": "Match-3 Under Contract",
+  "version_label": "v1.0.0"
+}

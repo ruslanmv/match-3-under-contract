@@ -1,0 +1,47 @@
+{
+  "batch_id": "bat-5c5b9d78a780",
+  "change_type": "add-feature",
+  "commit_ref": "mc-eb05dc6d6f40",
+  "goal_md": "Swap and match detection",
+  "is_repair": false,
+  "ordinal": 2,
+  "parent_commit_ref": "mc-8200e9006db3",
+  "plan": {
+    "acceptance_commands": [
+      "test -f frontend/index.html",
+      "grep -q '<canvas' frontend/index.html"
+    ],
+    "allowed_files": [
+      "frontend/index.html"
+    ],
+    "batch_id": "bat-5c5b9d78a780",
+    "blueprint_id": "bp-f3f1f7fe2e10",
+    "change_summary": [
+      "Apply requested changes",
+      "Update prompt pack"
+    ],
+    "change_type": "add-feature",
+    "goal_md": "Swap and match detection",
+    "is_repair": false,
+    "ordinal": 2,
+    "parent_commit_ref": "mc-8200e9006db3",
+    "schema_version": "matrix.builder.batch-plan/v1",
+    "tasks": [
+      {
+        "acceptance_criteria": [
+          "Change implemented",
+          "Tests pass",
+          "No Matrix control files changed"
+        ],
+        "allowed_files": [
+          "frontend/index.html"
+        ],
+        "task_id": "TASK-002",
+        "title": "Swap and match detection"
+      }
+    ],
+    "title": "Swap and match detection"
+  },
+  "status": "committed",
+  "title": "Swap and match detection"
+}

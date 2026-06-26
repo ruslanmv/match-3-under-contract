@@ -1,0 +1,47 @@
+{
+  "batch_id": "bat-c337f3680ead",
+  "change_type": "add-feature",
+  "commit_ref": "mc-721814e1b8c7",
+  "goal_md": "Levels, moves, screens, high score, polish",
+  "is_repair": false,
+  "ordinal": 5,
+  "parent_commit_ref": "mc-ae0fc4388e80",
+  "plan": {
+    "acceptance_commands": [
+      "test -f frontend/index.html",
+      "grep -q '<canvas' frontend/index.html"
+    ],
+    "allowed_files": [
+      "frontend/index.html"
+    ],
+    "batch_id": "bat-c337f3680ead",
+    "blueprint_id": "bp-f3f1f7fe2e10",
+    "change_summary": [
+      "Apply requested changes",
+      "Update prompt pack"
+    ],
+    "change_type": "add-feature",
+    "goal_md": "Levels, moves, screens, high score, polish",
+    "is_repair": false,
+    "ordinal": 5,
+    "parent_commit_ref": "mc-ae0fc4388e80",
+    "schema_version": "matrix.builder.batch-plan/v1",
+    "tasks": [
+      {
+        "acceptance_criteria": [
+          "Change implemented",
+          "Tests pass",
+          "No Matrix control files changed"
+        ],
+        "allowed_files": [
+          "frontend/index.html"
+        ],
+        "task_id": "TASK-002",
+        "title": "Levels, moves, screens, high score, polish"
+      }
+    ],
+    "title": "Levels, moves, screens, high score, polish"
+  },
+  "status": "committed",
+  "title": "Levels, moves, screens, high score, polish"
+}

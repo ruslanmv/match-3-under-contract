@@ -1,0 +1,12 @@
+{
+  "batch_ref": "bat-5c5b9d78a780",
+  "changed": [
+    "frontend/index.html"
+  ],
+  "commit_no": 2,
+  "commit_ref": "mc-eb05dc6d6f40",
+  "parent_commit_ref": "mc-8200e9006db3",
+  "summary": "Swap and match detection",
+  "tree_hash": "sha256:959f9cada636604db33bc1ba82fed347457dcb032c37ac195b4343c5f0ea6e72",
+  "validation_status": "approved"
+}

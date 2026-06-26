@@ -1,0 +1,12 @@
+{
+  "batch_ref": "bat-8a9c5833cbc7",
+  "changed": [
+    "frontend/index.html"
+  ],
+  "commit_no": 3,
+  "commit_ref": "mc-c6326ada66b2",
+  "parent_commit_ref": "mc-eb05dc6d6f40",
+  "summary": "Clear, gravity, cascades, scoring",
+  "tree_hash": "sha256:959f9cada636604db33bc1ba82fed347457dcb032c37ac195b4343c5f0ea6e72",
+  "validation_status": "approved"
+}

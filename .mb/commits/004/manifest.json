@@ -1,0 +1,12 @@
+{
+  "batch_ref": "bat-95b4a8a739b9",
+  "changed": [
+    "frontend/index.html"
+  ],
+  "commit_no": 4,
+  "commit_ref": "mc-ae0fc4388e80",
+  "parent_commit_ref": "mc-c6326ada66b2",
+  "summary": "Juice: animations, particles, sound, mobile",
+  "tree_hash": "sha256:959f9cada636604db33bc1ba82fed347457dcb032c37ac195b4343c5f0ea6e72",
+  "validation_status": "approved"
+}

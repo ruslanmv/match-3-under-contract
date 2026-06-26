@@ -1,0 +1,47 @@
+{
+  "batch_id": "bat-42c1edc6e8cd",
+  "change_type": "add-feature",
+  "commit_ref": "mc-8200e9006db3",
+  "goal_md": "Batch 1 foundation",
+  "is_repair": false,
+  "ordinal": 1,
+  "parent_commit_ref": null,
+  "plan": {
+    "acceptance_commands": [
+      "test -f frontend/index.html",
+      "grep -q '<canvas' frontend/index.html"
+    ],
+    "allowed_files": [
+      "frontend/index.html"
+    ],
+    "batch_id": "bat-42c1edc6e8cd",
+    "blueprint_id": "bp-f3f1f7fe2e10",
+    "change_summary": [
+      "Apply requested changes",
+      "Update prompt pack"
+    ],
+    "change_type": "add-feature",
+    "goal_md": "Batch 1 foundation",
+    "is_repair": false,
+    "ordinal": 1,
+    "parent_commit_ref": null,
+    "schema_version": "matrix.builder.batch-plan/v1",
+    "tasks": [
+      {
+        "acceptance_criteria": [
+          "Change implemented",
+          "Tests pass",
+          "No Matrix control files changed"
+        ],
+        "allowed_files": [
+          "frontend/index.html"
+        ],
+        "task_id": "TASK-002",
+        "title": "Foundation: 8x8 neon gem board, canvas render, no initial matches"
+      }
+    ],
+    "title": "Foundation: 8x8 neon gem board, canvas render, no initial matches"
+  },
+  "status": "committed",
+  "title": "Foundation: 8x8 neon gem board, canvas render, no initial matches"
+}
